@@ -1,6 +1,6 @@
 {
- "version": "1.1.42",
- "zip": "AD88-Giam-Sat-Cong-Nap-v1.1.42.zip",
- "sha256": "ed97c3837030e97a17c3feab013108968ca19aad5ff10b5a1b9e81c36a4c5eb4",
- "notes": "Lệnh ảo: cập nhật CAMNAP nhanh — mỗi phút đọc thẳng danh sách thành viên CAMNAP trên BO, tài khoản nào vừa bị cấm nạp tự chuyển Đã lọc; tài khoản không có trong danh sách thì hỏi riêng 2 phút/lần."
+ "version": "1.1.43",
+ "zip": "AD88-Giam-Sat-Cong-Nap-v1.1.43.zip",
+ "sha256": "32f288f8ff895707a3f2f4abec50911ae84eae67a0145805edc42cfc48b2d206",
+ "notes": "Cảnh báo: thêm nút Sao chép mã đơn trong khung Xem đơn — chép toàn bộ mã đơn của cổng, mỗi mã 1 dòng, để gửi nhà thứ 3 kiểm tra."
 }
